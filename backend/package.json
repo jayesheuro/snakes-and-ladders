@@ -1,0 +1,19 @@
+{
+    "name": "snakes-and-ladders-backend",
+    "version": "1.0.0",
+    "description": "Snake and Ladders multiplayer backend",
+    "main": "src/index.js",
+    "type": "commonjs",
+    "scripts": {
+        "start": "node src/index.js",
+        "dev": "nodemon --ignore db.json --ignore '*.json.tmp' src/index.js"
+    },
+    "dependencies": {
+        "cors": "2.8.5",
+        "express": "4.18.2",
+        "socket.io": "4.7.4"
+    },
+    "devDependencies": {
+        "nodemon": "3.1.0"
+    }
+}
